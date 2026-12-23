@@ -1,0 +1,501 @@
+﻿Order_ID,Order_Date,Customer,City,Region,Product,Category,Quantity,Unit_Price,Discount_Rate,Revenue,Cost,Profit
+ORD0001,2025-04-25,Customer 018,Mumbai,West,Laptop,Electronics,3,55000,0.05,156750.0,123000,33750.0
+ORD0002,2025-01-17,Customer 004,Mumbai,West,Phone,Electronics,5,22000,0.15,93500.0,80000,13500.0
+ORD0003,2025-10-15,Customer 026,Mumbai,West,Office Chair,Furniture,2,7000,0,14000,9600,4400
+ORD0004,2025-01-04,Customer 098,Jaipur,North,Office Chair,Furniture,4,7000,0.1,25200.0,19200,6000.0
+ORD0005,2025-03-21,Customer 028,Delhi,North,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0006,2025-02-19,Customer 046,Hyderabad,South,Phone,Electronics,1,22000,0.15,18700.0,16000,2700.0
+ORD0007,2025-10-02,Customer 016,Hyderabad,South,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0008,2025-11-18,Customer 080,Jaipur,North,Phone,Electronics,5,22000,0.1,99000.0,80000,19000.0
+ORD0009,2025-12-05,Customer 030,Hyderabad,South,Office Chair,Furniture,1,7000,0,7000,4800,2200
+ORD0010,2025-07-14,Customer 036,Kolkata,East,Phone,Electronics,2,22000,0,44000,32000,12000
+ORD0011,2025-07-01,Customer 027,Ahmedabad,West,Notebook,Stationery,2,80,0.1,144.0,70,74.0
+ORD0012,2025-10-01,Customer 094,Kolkata,East,Phone,Electronics,5,22000,0.05,104500.0,80000,24500.0
+ORD0013,2025-05-19,Customer 119,Bengaluru,South,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0014,2025-01-17,Customer 104,Bengaluru,South,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0015,2025-04-19,Customer 117,Hyderabad,South,Pen Set,Stationery,3,150,0,450,195,255
+ORD0016,2025-11-26,Customer 059,Hyderabad,South,Office Chair,Furniture,4,7000,0.15,23800.0,19200,4600.0
+ORD0017,2025-10-15,Customer 069,Delhi,North,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0018,2025-07-05,Customer 029,Kolkata,East,Pen Set,Stationery,5,150,0.15,637.5,325,312.5
+ORD0019,2025-02-26,Customer 020,Delhi,North,Backpack,Accessories,1,1800,0,1800,950,850
+ORD0020,2025-07-17,Customer 049,Delhi,North,Pen Set,Stationery,5,150,0,750,325,425
+ORD0021,2025-12-15,Customer 093,Ahmedabad,West,Desk,Furniture,5,9500,0,47500,34000,13500
+ORD0022,2025-05-31,Customer 056,Mumbai,West,Desk,Furniture,3,9500,0,28500,20400,8100
+ORD0023,2025-09-14,Customer 098,Delhi,North,Backpack,Accessories,1,1800,0.1,1620.0,950,670.0
+ORD0024,2025-03-20,Customer 048,Delhi,North,Phone,Electronics,3,22000,0.05,62700.0,48000,14700.0
+ORD0025,2025-09-08,Customer 003,Delhi,North,Laptop,Electronics,5,55000,0.1,247500.0,205000,42500.0
+ORD0026,2025-01-30,Customer 031,Mumbai,West,Notebook,Stationery,3,80,0.05,228.0,105,123.0
+ORD0027,2025-09-30,Customer 099,Mumbai,West,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0028,2025-05-16,Customer 068,Delhi,North,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0029,2025-06-09,Customer 052,Jaipur,North,Office Chair,Furniture,5,7000,0.05,33250.0,24000,9250.0
+ORD0030,2025-03-03,Customer 032,Hyderabad,South,Backpack,Accessories,5,1800,0.15,7650.0,4750,2900.0
+ORD0031,2025-10-29,Customer 071,Bengaluru,South,Phone,Electronics,3,22000,0,66000,48000,18000
+ORD0032,2025-12-29,Customer 081,Bengaluru,South,Office Chair,Furniture,1,7000,0,7000,4800,2200
+ORD0033,2025-06-19,Customer 010,Pune,West,Office Chair,Furniture,1,7000,0,7000,4800,2200
+ORD0034,2025-10-04,Customer 017,Bengaluru,South,Desk,Furniture,4,9500,0.05,36100.0,27200,8900.0
+ORD0035,2025-04-08,Customer 013,Ahmedabad,West,Office Chair,Furniture,4,7000,0.15,23800.0,19200,4600.0
+ORD0036,2025-07-30,Customer 060,Mumbai,West,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0037,2025-06-23,Customer 103,Pune,West,Phone,Electronics,1,22000,0.15,18700.0,16000,2700.0
+ORD0038,2025-10-02,Customer 058,Mumbai,West,Office Chair,Furniture,2,7000,0.05,13300.0,9600,3700.0
+ORD0039,2025-08-25,Customer 032,Delhi,North,Pen Set,Stationery,2,150,0.1,270.0,130,140.0
+ORD0040,2025-01-26,Customer 084,Mumbai,West,Backpack,Accessories,5,1800,0,9000,4750,4250
+ORD0041,2025-07-28,Customer 063,Pune,West,Phone,Electronics,2,22000,0.05,41800.0,32000,9800.0
+ORD0042,2025-03-26,Customer 049,Ahmedabad,West,Office Chair,Furniture,4,7000,0,28000,19200,8800
+ORD0043,2025-05-27,Customer 055,Pune,West,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0044,2025-04-22,Customer 008,Ahmedabad,West,Headphones,Electronics,2,2500,0.1,4500.0,2600,1900.0
+ORD0045,2025-10-27,Customer 062,Pune,West,Notebook,Stationery,1,80,0,80,35,45
+ORD0046,2025-04-06,Customer 009,Delhi,North,Laptop,Electronics,5,55000,0,275000,205000,70000
+ORD0047,2025-10-19,Customer 032,Mumbai,West,Office Chair,Furniture,4,7000,0,28000,19200,8800
+ORD0048,2025-05-14,Customer 027,Pune,West,Phone,Electronics,4,22000,0.1,79200.0,64000,15200.0
+ORD0049,2025-03-09,Customer 086,Hyderabad,South,Office Chair,Furniture,3,7000,0.15,17850.0,14400,3450.0
+ORD0050,2025-01-05,Customer 059,Kolkata,East,Backpack,Accessories,3,1800,0,5400,2850,2550
+ORD0051,2025-09-17,Customer 034,Mumbai,West,Phone,Electronics,5,22000,0.05,104500.0,80000,24500.0
+ORD0052,2025-07-09,Customer 037,Delhi,North,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0053,2025-11-10,Customer 104,Delhi,North,Backpack,Accessories,5,1800,0.1,8100.0,4750,3350.0
+ORD0054,2025-05-16,Customer 015,Pune,West,Desk,Furniture,1,9500,0.05,9025.0,6800,2225.0
+ORD0055,2025-11-06,Customer 027,Mumbai,West,Headphones,Electronics,3,2500,0.1,6750.0,3900,2850.0
+ORD0056,2025-05-09,Customer 116,Hyderabad,South,Office Chair,Furniture,3,7000,0.15,17850.0,14400,3450.0
+ORD0057,2025-01-23,Customer 001,Pune,West,Phone,Electronics,4,22000,0.1,79200.0,64000,15200.0
+ORD0058,2025-08-15,Customer 071,Hyderabad,South,Headphones,Electronics,3,2500,0.05,7125.0,3900,3225.0
+ORD0059,2025-12-20,Customer 116,Jaipur,North,Laptop,Electronics,1,55000,0,55000,41000,14000
+ORD0060,2025-08-09,Customer 017,Delhi,North,Laptop,Electronics,3,55000,0.05,156750.0,123000,33750.0
+ORD0061,2025-07-03,Customer 027,Pune,West,Desk,Furniture,3,9500,0,28500,20400,8100
+ORD0062,2025-11-14,Customer 096,Bengaluru,South,Phone,Electronics,3,22000,0.15,56100.0,48000,8100.0
+ORD0063,2025-07-31,Customer 004,Delhi,North,Office Chair,Furniture,2,7000,0.05,13300.0,9600,3700.0
+ORD0064,2025-05-17,Customer 021,Delhi,North,Notebook,Stationery,4,80,0.05,304.0,140,164.0
+ORD0065,2025-04-24,Customer 026,Mumbai,West,Pen Set,Stationery,1,150,0.15,127.5,65,62.5
+ORD0066,2025-04-25,Customer 004,Ahmedabad,West,Notebook,Stationery,3,80,0.05,228.0,105,123.0
+ORD0067,2025-02-05,Customer 099,Bengaluru,South,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0068,2025-12-14,Customer 108,Kolkata,East,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0069,2025-04-02,Customer 075,Hyderabad,South,Laptop,Electronics,1,55000,0.1,49500.0,41000,8500.0
+ORD0070,2025-06-26,Customer 094,Kolkata,East,Laptop,Electronics,1,55000,0.15,46750.0,41000,5750.0
+ORD0071,2025-07-17,Customer 116,Hyderabad,South,Pen Set,Stationery,5,150,0,750,325,425
+ORD0072,2025-01-01,Customer 067,Bengaluru,South,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0073,2025-12-07,Customer 118,Bengaluru,South,Notebook,Stationery,4,80,0,320,140,180
+ORD0074,2025-09-17,Customer 040,Hyderabad,South,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0075,2025-10-11,Customer 017,Jaipur,North,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0076,2025-11-12,Customer 073,Bengaluru,South,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0077,2025-06-05,Customer 037,Kolkata,East,Pen Set,Stationery,5,150,0,750,325,425
+ORD0078,2025-08-27,Customer 057,Bengaluru,South,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0079,2025-03-28,Customer 085,Ahmedabad,West,Office Chair,Furniture,5,7000,0.15,29750.0,24000,5750.0
+ORD0080,2025-02-17,Customer 105,Mumbai,West,Desk,Furniture,5,9500,0.1,42750.0,34000,8750.0
+ORD0081,2025-03-17,Customer 004,Bengaluru,South,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0082,2025-08-22,Customer 054,Pune,West,Office Chair,Furniture,4,7000,0,28000,19200,8800
+ORD0083,2025-05-05,Customer 019,Bengaluru,South,Pen Set,Stationery,4,150,0.15,510.0,260,250.0
+ORD0084,2025-04-01,Customer 103,Pune,West,Phone,Electronics,4,22000,0.05,83600.0,64000,19600.0
+ORD0085,2025-03-04,Customer 059,Ahmedabad,West,Laptop,Electronics,5,55000,0.05,261250.0,205000,56250.0
+ORD0086,2025-08-15,Customer 079,Delhi,North,Backpack,Accessories,5,1800,0.1,8100.0,4750,3350.0
+ORD0087,2025-08-19,Customer 034,Jaipur,North,Backpack,Accessories,2,1800,0.15,3060.0,1900,1160.0
+ORD0088,2025-11-17,Customer 031,Bengaluru,South,Desk,Furniture,5,9500,0.15,40375.0,34000,6375.0
+ORD0089,2025-05-01,Customer 035,Kolkata,East,Backpack,Accessories,1,1800,0.1,1620.0,950,670.0
+ORD0090,2025-03-12,Customer 020,Hyderabad,South,Notebook,Stationery,5,80,0,400,175,225
+ORD0091,2025-02-02,Customer 054,Bengaluru,South,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0092,2025-08-01,Customer 008,Jaipur,North,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0093,2025-10-22,Customer 049,Bengaluru,South,Pen Set,Stationery,4,150,0,600,260,340
+ORD0094,2025-07-19,Customer 110,Ahmedabad,West,Laptop,Electronics,3,55000,0.1,148500.0,123000,25500.0
+ORD0095,2025-05-20,Customer 056,Jaipur,North,Office Chair,Furniture,4,7000,0.05,26600.0,19200,7400.0
+ORD0096,2025-12-09,Customer 087,Ahmedabad,West,Laptop,Electronics,4,55000,0.1,198000.0,164000,34000.0
+ORD0097,2025-11-15,Customer 069,Jaipur,North,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0098,2025-02-12,Customer 083,Pune,West,Pen Set,Stationery,5,150,0,750,325,425
+ORD0099,2025-01-26,Customer 034,Jaipur,North,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0100,2025-06-17,Customer 044,Jaipur,North,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0101,2025-02-11,Customer 061,Jaipur,North,Desk,Furniture,4,9500,0.1,34200.0,27200,7000.0
+ORD0102,2025-11-29,Customer 009,Pune,West,Laptop,Electronics,3,55000,0.05,156750.0,123000,33750.0
+ORD0103,2025-01-11,Customer 080,Pune,West,Laptop,Electronics,2,55000,0.05,104500.0,82000,22500.0
+ORD0104,2025-12-09,Customer 015,Delhi,North,Office Chair,Furniture,2,7000,0.15,11900.0,9600,2300.0
+ORD0105,2025-03-27,Customer 078,Bengaluru,South,Backpack,Accessories,3,1800,0.1,4860.0,2850,2010.0
+ORD0106,2025-10-24,Customer 004,Mumbai,West,Headphones,Electronics,3,2500,0,7500,3900,3600
+ORD0107,2025-02-08,Customer 076,Kolkata,East,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0108,2025-10-17,Customer 101,Bengaluru,South,Phone,Electronics,3,22000,0,66000,48000,18000
+ORD0109,2025-12-05,Customer 048,Pune,West,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0110,2025-09-08,Customer 014,Mumbai,West,Notebook,Stationery,1,80,0.15,68.0,35,33.0
+ORD0111,2025-08-11,Customer 023,Jaipur,North,Notebook,Stationery,4,80,0.05,304.0,140,164.0
+ORD0112,2025-10-31,Customer 035,Kolkata,East,Backpack,Accessories,4,1800,0.15,6120.0,3800,2320.0
+ORD0113,2025-08-19,Customer 032,Hyderabad,South,Office Chair,Furniture,1,7000,0.1,6300.0,4800,1500.0
+ORD0114,2025-09-11,Customer 109,Ahmedabad,West,Pen Set,Stationery,3,150,0,450,195,255
+ORD0115,2025-07-01,Customer 103,Hyderabad,South,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0116,2025-10-12,Customer 002,Kolkata,East,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0117,2025-09-08,Customer 072,Bengaluru,South,Phone,Electronics,2,22000,0.15,37400.0,32000,5400.0
+ORD0118,2025-01-09,Customer 012,Bengaluru,South,Backpack,Accessories,4,1800,0.15,6120.0,3800,2320.0
+ORD0119,2025-06-06,Customer 085,Kolkata,East,Office Chair,Furniture,4,7000,0.05,26600.0,19200,7400.0
+ORD0120,2025-08-06,Customer 096,Hyderabad,South,Backpack,Accessories,5,1800,0.1,8100.0,4750,3350.0
+ORD0121,2025-06-06,Customer 033,Hyderabad,South,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0122,2025-03-03,Customer 096,Bengaluru,South,Phone,Electronics,2,22000,0.1,39600.0,32000,7600.0
+ORD0123,2025-05-22,Customer 093,Delhi,North,Office Chair,Furniture,2,7000,0.15,11900.0,9600,2300.0
+ORD0124,2025-04-27,Customer 047,Kolkata,East,Phone,Electronics,2,22000,0.1,39600.0,32000,7600.0
+ORD0125,2025-05-21,Customer 006,Delhi,North,Desk,Furniture,1,9500,0.05,9025.0,6800,2225.0
+ORD0126,2025-02-22,Customer 112,Pune,West,Desk,Furniture,2,9500,0.15,16150.0,13600,2550.0
+ORD0127,2025-08-14,Customer 044,Pune,West,Desk,Furniture,4,9500,0.15,32300.0,27200,5100.0
+ORD0128,2025-02-28,Customer 106,Delhi,North,Laptop,Electronics,3,55000,0.15,140250.0,123000,17250.0
+ORD0129,2025-10-23,Customer 081,Mumbai,West,Pen Set,Stationery,4,150,0,600,260,340
+ORD0130,2025-02-13,Customer 032,Pune,West,Headphones,Electronics,2,2500,0.1,4500.0,2600,1900.0
+ORD0131,2025-09-25,Customer 049,Mumbai,West,Pen Set,Stationery,5,150,0.05,712.5,325,387.5
+ORD0132,2025-06-06,Customer 073,Ahmedabad,West,Backpack,Accessories,3,1800,0.15,4590.0,2850,1740.0
+ORD0133,2025-05-16,Customer 085,Pune,West,Phone,Electronics,2,22000,0.05,41800.0,32000,9800.0
+ORD0134,2025-10-10,Customer 010,Mumbai,West,Headphones,Electronics,2,2500,0.05,4750.0,2600,2150.0
+ORD0135,2025-12-19,Customer 077,Delhi,North,Laptop,Electronics,4,55000,0.15,187000.0,164000,23000.0
+ORD0136,2025-05-28,Customer 091,Ahmedabad,West,Desk,Furniture,1,9500,0.05,9025.0,6800,2225.0
+ORD0137,2025-05-16,Customer 101,Kolkata,East,Backpack,Accessories,1,1800,0.05,1710.0,950,760.0
+ORD0138,2025-11-28,Customer 020,Bengaluru,South,Pen Set,Stationery,1,150,0.05,142.5,65,77.5
+ORD0139,2025-03-26,Customer 102,Kolkata,East,Headphones,Electronics,1,2500,0,2500,1300,1200
+ORD0140,2025-08-28,Customer 089,Kolkata,East,Desk,Furniture,4,9500,0,38000,27200,10800
+ORD0141,2025-08-13,Customer 011,Kolkata,East,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0142,2025-01-14,Customer 012,Pune,West,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0143,2025-03-31,Customer 061,Bengaluru,South,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0144,2025-11-22,Customer 105,Ahmedabad,West,Desk,Furniture,2,9500,0.15,16150.0,13600,2550.0
+ORD0145,2025-07-29,Customer 043,Ahmedabad,West,Phone,Electronics,4,22000,0.1,79200.0,64000,15200.0
+ORD0146,2025-07-30,Customer 089,Hyderabad,South,Phone,Electronics,2,22000,0.1,39600.0,32000,7600.0
+ORD0147,2025-08-21,Customer 012,Ahmedabad,West,Desk,Furniture,4,9500,0,38000,27200,10800
+ORD0148,2025-07-26,Customer 111,Hyderabad,South,Desk,Furniture,3,9500,0,28500,20400,8100
+ORD0149,2025-04-07,Customer 067,Pune,West,Backpack,Accessories,4,1800,0,7200,3800,3400
+ORD0150,2025-04-15,Customer 035,Hyderabad,South,Backpack,Accessories,4,1800,0,7200,3800,3400
+ORD0151,2025-03-04,Customer 004,Delhi,North,Desk,Furniture,4,9500,0.15,32300.0,27200,5100.0
+ORD0152,2025-10-10,Customer 053,Bengaluru,South,Headphones,Electronics,3,2500,0,7500,3900,3600
+ORD0153,2025-03-02,Customer 083,Mumbai,West,Office Chair,Furniture,1,7000,0.15,5950.0,4800,1150.0
+ORD0154,2025-08-01,Customer 107,Delhi,North,Backpack,Accessories,3,1800,0.1,4860.0,2850,2010.0
+ORD0155,2025-10-10,Customer 019,Ahmedabad,West,Backpack,Accessories,2,1800,0.15,3060.0,1900,1160.0
+ORD0156,2025-02-05,Customer 036,Jaipur,North,Office Chair,Furniture,5,7000,0.05,33250.0,24000,9250.0
+ORD0157,2025-01-02,Customer 037,Jaipur,North,Notebook,Stationery,5,80,0.1,360.0,175,185.0
+ORD0158,2025-10-03,Customer 062,Kolkata,East,Backpack,Accessories,2,1800,0.15,3060.0,1900,1160.0
+ORD0159,2025-08-22,Customer 120,Hyderabad,South,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0160,2025-04-30,Customer 110,Hyderabad,South,Office Chair,Furniture,2,7000,0.15,11900.0,9600,2300.0
+ORD0161,2025-12-28,Customer 117,Jaipur,North,Laptop,Electronics,3,55000,0.15,140250.0,123000,17250.0
+ORD0162,2025-01-19,Customer 017,Jaipur,North,Pen Set,Stationery,2,150,0.15,255.0,130,125.0
+ORD0163,2025-09-27,Customer 117,Hyderabad,South,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0164,2025-12-02,Customer 020,Ahmedabad,West,Laptop,Electronics,2,55000,0.15,93500.0,82000,11500.0
+ORD0165,2025-11-16,Customer 089,Mumbai,West,Backpack,Accessories,3,1800,0.1,4860.0,2850,2010.0
+ORD0166,2025-06-12,Customer 081,Jaipur,North,Phone,Electronics,3,22000,0.15,56100.0,48000,8100.0
+ORD0167,2025-05-01,Customer 081,Ahmedabad,West,Laptop,Electronics,5,55000,0,275000,205000,70000
+ORD0168,2025-02-20,Customer 098,Kolkata,East,Office Chair,Furniture,1,7000,0.15,5950.0,4800,1150.0
+ORD0169,2025-01-15,Customer 006,Mumbai,West,Backpack,Accessories,2,1800,0.1,3240.0,1900,1340.0
+ORD0170,2025-07-11,Customer 056,Hyderabad,South,Laptop,Electronics,3,55000,0.1,148500.0,123000,25500.0
+ORD0171,2025-10-17,Customer 088,Delhi,North,Office Chair,Furniture,5,7000,0.15,29750.0,24000,5750.0
+ORD0172,2025-11-09,Customer 112,Delhi,North,Headphones,Electronics,2,2500,0,5000,2600,2400
+ORD0173,2025-04-29,Customer 060,Jaipur,North,Office Chair,Furniture,4,7000,0.05,26600.0,19200,7400.0
+ORD0174,2025-08-27,Customer 116,Kolkata,East,Backpack,Accessories,3,1800,0,5400,2850,2550
+ORD0175,2025-06-26,Customer 076,Kolkata,East,Headphones,Electronics,1,2500,0.15,2125.0,1300,825.0
+ORD0176,2025-06-04,Customer 026,Kolkata,East,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0177,2025-07-15,Customer 074,Jaipur,North,Backpack,Accessories,1,1800,0.05,1710.0,950,760.0
+ORD0178,2025-12-04,Customer 051,Hyderabad,South,Desk,Furniture,3,9500,0,28500,20400,8100
+ORD0179,2025-11-07,Customer 096,Kolkata,East,Laptop,Electronics,5,55000,0,275000,205000,70000
+ORD0180,2025-04-23,Customer 082,Ahmedabad,West,Desk,Furniture,2,9500,0.1,17100.0,13600,3500.0
+ORD0181,2025-11-18,Customer 083,Bengaluru,South,Desk,Furniture,2,9500,0,19000,13600,5400
+ORD0182,2025-10-24,Customer 047,Pune,West,Desk,Furniture,4,9500,0,38000,27200,10800
+ORD0183,2025-08-01,Customer 023,Delhi,North,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0184,2025-09-29,Customer 065,Bengaluru,South,Headphones,Electronics,5,2500,0.1,11250.0,6500,4750.0
+ORD0185,2025-06-01,Customer 096,Kolkata,East,Headphones,Electronics,3,2500,0.15,6375.0,3900,2475.0
+ORD0186,2025-03-14,Customer 097,Hyderabad,South,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0187,2025-02-16,Customer 102,Bengaluru,South,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0188,2025-08-21,Customer 048,Jaipur,North,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0189,2025-12-12,Customer 030,Kolkata,East,Pen Set,Stationery,3,150,0,450,195,255
+ORD0190,2025-11-09,Customer 029,Ahmedabad,West,Laptop,Electronics,5,55000,0.1,247500.0,205000,42500.0
+ORD0191,2025-03-01,Customer 018,Mumbai,West,Backpack,Accessories,3,1800,0.15,4590.0,2850,1740.0
+ORD0192,2025-03-01,Customer 013,Pune,West,Laptop,Electronics,3,55000,0.15,140250.0,123000,17250.0
+ORD0193,2025-07-09,Customer 086,Bengaluru,South,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0194,2025-09-08,Customer 079,Jaipur,North,Headphones,Electronics,4,2500,0,10000,5200,4800
+ORD0195,2025-04-22,Customer 057,Jaipur,North,Desk,Furniture,1,9500,0.1,8550.0,6800,1750.0
+ORD0196,2025-12-18,Customer 048,Ahmedabad,West,Office Chair,Furniture,3,7000,0,21000,14400,6600
+ORD0197,2025-04-08,Customer 016,Hyderabad,South,Laptop,Electronics,4,55000,0.1,198000.0,164000,34000.0
+ORD0198,2025-01-26,Customer 101,Ahmedabad,West,Phone,Electronics,2,22000,0,44000,32000,12000
+ORD0199,2025-02-05,Customer 107,Hyderabad,South,Office Chair,Furniture,2,7000,0.05,13300.0,9600,3700.0
+ORD0200,2025-03-17,Customer 101,Bengaluru,South,Office Chair,Furniture,2,7000,0.1,12600.0,9600,3000.0
+ORD0201,2025-10-04,Customer 033,Pune,West,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0202,2025-01-08,Customer 046,Delhi,North,Phone,Electronics,1,22000,0.05,20900.0,16000,4900.0
+ORD0203,2025-05-16,Customer 007,Bengaluru,South,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0204,2025-02-02,Customer 061,Delhi,North,Pen Set,Stationery,5,150,0,750,325,425
+ORD0205,2025-08-20,Customer 065,Ahmedabad,West,Notebook,Stationery,5,80,0,400,175,225
+ORD0206,2025-08-23,Customer 083,Bengaluru,South,Laptop,Electronics,5,55000,0.1,247500.0,205000,42500.0
+ORD0207,2025-08-07,Customer 088,Pune,West,Laptop,Electronics,4,55000,0.15,187000.0,164000,23000.0
+ORD0208,2025-02-11,Customer 042,Mumbai,West,Backpack,Accessories,4,1800,0,7200,3800,3400
+ORD0209,2025-11-16,Customer 082,Delhi,North,Phone,Electronics,2,22000,0.1,39600.0,32000,7600.0
+ORD0210,2025-08-21,Customer 065,Hyderabad,South,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0211,2025-08-09,Customer 058,Jaipur,North,Phone,Electronics,1,22000,0.05,20900.0,16000,4900.0
+ORD0212,2025-07-24,Customer 054,Bengaluru,South,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0213,2025-12-07,Customer 033,Mumbai,West,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0214,2025-02-16,Customer 107,Hyderabad,South,Headphones,Electronics,4,2500,0,10000,5200,4800
+ORD0215,2025-07-10,Customer 104,Mumbai,West,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0216,2025-12-10,Customer 016,Delhi,North,Laptop,Electronics,5,55000,0.1,247500.0,205000,42500.0
+ORD0217,2025-05-28,Customer 077,Jaipur,North,Notebook,Stationery,4,80,0,320,140,180
+ORD0218,2025-03-21,Customer 085,Kolkata,East,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0219,2025-10-12,Customer 048,Ahmedabad,West,Office Chair,Furniture,1,7000,0.1,6300.0,4800,1500.0
+ORD0220,2025-08-08,Customer 109,Mumbai,West,Desk,Furniture,5,9500,0.05,45125.0,34000,11125.0
+ORD0221,2025-05-20,Customer 090,Pune,West,Desk,Furniture,1,9500,0.05,9025.0,6800,2225.0
+ORD0222,2025-04-03,Customer 112,Kolkata,East,Notebook,Stationery,3,80,0,240,105,135
+ORD0223,2025-11-21,Customer 004,Delhi,North,Pen Set,Stationery,1,150,0.05,142.5,65,77.5
+ORD0224,2025-08-21,Customer 044,Mumbai,West,Office Chair,Furniture,4,7000,0.15,23800.0,19200,4600.0
+ORD0225,2025-10-18,Customer 077,Delhi,North,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0226,2025-11-13,Customer 007,Mumbai,West,Laptop,Electronics,2,55000,0.05,104500.0,82000,22500.0
+ORD0227,2025-09-06,Customer 078,Mumbai,West,Desk,Furniture,4,9500,0.15,32300.0,27200,5100.0
+ORD0228,2025-09-20,Customer 015,Ahmedabad,West,Pen Set,Stationery,3,150,0.05,427.5,195,232.5
+ORD0229,2025-12-14,Customer 087,Hyderabad,South,Pen Set,Stationery,1,150,0.1,135.0,65,70.0
+ORD0230,2025-07-22,Customer 077,Ahmedabad,West,Desk,Furniture,1,9500,0.05,9025.0,6800,2225.0
+ORD0231,2025-04-19,Customer 099,Pune,West,Laptop,Electronics,2,55000,0.1,99000.0,82000,17000.0
+ORD0232,2025-03-03,Customer 001,Delhi,North,Desk,Furniture,3,9500,0.1,25650.0,20400,5250.0
+ORD0233,2025-07-14,Customer 069,Ahmedabad,West,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0234,2025-01-22,Customer 056,Bengaluru,South,Notebook,Stationery,1,80,0.15,68.0,35,33.0
+ORD0235,2025-10-22,Customer 055,Pune,West,Backpack,Accessories,1,1800,0.1,1620.0,950,670.0
+ORD0236,2025-07-27,Customer 003,Jaipur,North,Pen Set,Stationery,3,150,0,450,195,255
+ORD0237,2025-12-20,Customer 118,Hyderabad,South,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0238,2025-05-05,Customer 056,Hyderabad,South,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0239,2025-06-23,Customer 029,Jaipur,North,Phone,Electronics,4,22000,0.1,79200.0,64000,15200.0
+ORD0240,2025-09-29,Customer 066,Hyderabad,South,Headphones,Electronics,1,2500,0,2500,1300,1200
+ORD0241,2025-05-01,Customer 014,Bengaluru,South,Notebook,Stationery,3,80,0.05,228.0,105,123.0
+ORD0242,2025-11-05,Customer 020,Delhi,North,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0243,2025-10-16,Customer 098,Mumbai,West,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0244,2025-08-14,Customer 009,Ahmedabad,West,Notebook,Stationery,3,80,0.05,228.0,105,123.0
+ORD0245,2025-10-30,Customer 008,Ahmedabad,West,Backpack,Accessories,3,1800,0.1,4860.0,2850,2010.0
+ORD0246,2025-08-20,Customer 005,Hyderabad,South,Phone,Electronics,3,22000,0.15,56100.0,48000,8100.0
+ORD0247,2025-11-27,Customer 111,Pune,West,Notebook,Stationery,3,80,0,240,105,135
+ORD0248,2025-08-19,Customer 117,Mumbai,West,Pen Set,Stationery,4,150,0,600,260,340
+ORD0249,2025-09-14,Customer 020,Bengaluru,South,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0250,2025-02-13,Customer 065,Pune,West,Backpack,Accessories,1,1800,0.1,1620.0,950,670.0
+ORD0251,2025-08-13,Customer 068,Delhi,North,Laptop,Electronics,2,55000,0.15,93500.0,82000,11500.0
+ORD0252,2025-07-18,Customer 053,Delhi,North,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0253,2025-06-18,Customer 013,Hyderabad,South,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0254,2025-06-20,Customer 011,Jaipur,North,Desk,Furniture,3,9500,0.05,27075.0,20400,6675.0
+ORD0255,2025-03-08,Customer 077,Delhi,North,Notebook,Stationery,3,80,0.15,204.0,105,99.0
+ORD0256,2025-11-26,Customer 102,Mumbai,West,Desk,Furniture,5,9500,0.15,40375.0,34000,6375.0
+ORD0257,2025-11-27,Customer 086,Hyderabad,South,Headphones,Electronics,5,2500,0,12500,6500,6000
+ORD0258,2025-06-08,Customer 024,Jaipur,North,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0259,2025-04-26,Customer 018,Bengaluru,South,Notebook,Stationery,4,80,0.05,304.0,140,164.0
+ORD0260,2025-09-17,Customer 099,Delhi,North,Phone,Electronics,3,22000,0,66000,48000,18000
+ORD0261,2025-11-02,Customer 049,Pune,West,Notebook,Stationery,5,80,0.05,380.0,175,205.0
+ORD0262,2025-08-13,Customer 006,Delhi,North,Headphones,Electronics,2,2500,0.05,4750.0,2600,2150.0
+ORD0263,2025-11-09,Customer 037,Jaipur,North,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0264,2025-06-08,Customer 104,Ahmedabad,West,Office Chair,Furniture,5,7000,0.05,33250.0,24000,9250.0
+ORD0265,2025-08-25,Customer 099,Ahmedabad,West,Office Chair,Furniture,3,7000,0.15,17850.0,14400,3450.0
+ORD0266,2025-03-24,Customer 105,Kolkata,East,Pen Set,Stationery,5,150,0.15,637.5,325,312.5
+ORD0267,2025-11-25,Customer 062,Bengaluru,South,Headphones,Electronics,3,2500,0,7500,3900,3600
+ORD0268,2025-05-26,Customer 011,Hyderabad,South,Phone,Electronics,5,22000,0,110000,80000,30000
+ORD0269,2025-08-12,Customer 012,Delhi,North,Desk,Furniture,4,9500,0.05,36100.0,27200,8900.0
+ORD0270,2025-08-01,Customer 007,Bengaluru,South,Backpack,Accessories,3,1800,0,5400,2850,2550
+ORD0271,2025-02-11,Customer 048,Jaipur,North,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0272,2025-11-29,Customer 043,Bengaluru,South,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0273,2025-08-30,Customer 090,Delhi,North,Headphones,Electronics,1,2500,0.1,2250.0,1300,950.0
+ORD0274,2025-02-10,Customer 003,Delhi,North,Backpack,Accessories,4,1800,0,7200,3800,3400
+ORD0275,2025-02-26,Customer 100,Kolkata,East,Office Chair,Furniture,2,7000,0.15,11900.0,9600,2300.0
+ORD0276,2025-01-25,Customer 031,Kolkata,East,Office Chair,Furniture,3,7000,0,21000,14400,6600
+ORD0277,2025-09-13,Customer 077,Jaipur,North,Backpack,Accessories,1,1800,0,1800,950,850
+ORD0278,2025-08-08,Customer 001,Pune,West,Office Chair,Furniture,2,7000,0.1,12600.0,9600,3000.0
+ORD0279,2025-04-06,Customer 086,Hyderabad,South,Office Chair,Furniture,5,7000,0.15,29750.0,24000,5750.0
+ORD0280,2025-07-19,Customer 112,Mumbai,West,Notebook,Stationery,1,80,0,80,35,45
+ORD0281,2025-05-10,Customer 096,Ahmedabad,West,Laptop,Electronics,4,55000,0.1,198000.0,164000,34000.0
+ORD0282,2025-05-04,Customer 094,Pune,West,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0283,2025-06-30,Customer 070,Mumbai,West,Notebook,Stationery,2,80,0,160,70,90
+ORD0284,2025-11-20,Customer 024,Hyderabad,South,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0285,2025-05-31,Customer 026,Delhi,North,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0286,2025-06-08,Customer 066,Pune,West,Office Chair,Furniture,1,7000,0.1,6300.0,4800,1500.0
+ORD0287,2025-11-28,Customer 025,Jaipur,North,Backpack,Accessories,3,1800,0,5400,2850,2550
+ORD0288,2025-05-20,Customer 016,Kolkata,East,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0289,2025-07-17,Customer 044,Hyderabad,South,Pen Set,Stationery,4,150,0.15,510.0,260,250.0
+ORD0290,2025-09-23,Customer 035,Delhi,North,Backpack,Accessories,4,1800,0.1,6480.0,3800,2680.0
+ORD0291,2025-11-05,Customer 106,Mumbai,West,Pen Set,Stationery,1,150,0.15,127.5,65,62.5
+ORD0292,2025-02-10,Customer 042,Delhi,North,Desk,Furniture,3,9500,0,28500,20400,8100
+ORD0293,2025-03-27,Customer 089,Kolkata,East,Desk,Furniture,4,9500,0.15,32300.0,27200,5100.0
+ORD0294,2025-06-30,Customer 079,Ahmedabad,West,Notebook,Stationery,4,80,0,320,140,180
+ORD0295,2025-12-10,Customer 082,Jaipur,North,Desk,Furniture,1,9500,0,9500,6800,2700
+ORD0296,2025-01-16,Customer 019,Jaipur,North,Notebook,Stationery,5,80,0.05,380.0,175,205.0
+ORD0297,2025-05-01,Customer 100,Ahmedabad,West,Laptop,Electronics,2,55000,0,110000,82000,28000
+ORD0298,2025-11-06,Customer 020,Hyderabad,South,Notebook,Stationery,4,80,0,320,140,180
+ORD0299,2025-02-09,Customer 074,Ahmedabad,West,Notebook,Stationery,3,80,0.15,204.0,105,99.0
+ORD0300,2025-11-29,Customer 036,Delhi,North,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0301,2025-09-13,Customer 067,Bengaluru,South,Phone,Electronics,1,22000,0.05,20900.0,16000,4900.0
+ORD0302,2025-12-27,Customer 058,Jaipur,North,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0303,2025-03-04,Customer 018,Bengaluru,South,Desk,Furniture,4,9500,0.05,36100.0,27200,8900.0
+ORD0304,2025-02-14,Customer 104,Mumbai,West,Backpack,Accessories,2,1800,0.15,3060.0,1900,1160.0
+ORD0305,2025-06-03,Customer 109,Hyderabad,South,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0306,2025-03-04,Customer 026,Delhi,North,Headphones,Electronics,3,2500,0.05,7125.0,3900,3225.0
+ORD0307,2025-07-04,Customer 071,Delhi,North,Office Chair,Furniture,4,7000,0,28000,19200,8800
+ORD0308,2025-11-10,Customer 114,Hyderabad,South,Backpack,Accessories,5,1800,0.05,8550.0,4750,3800.0
+ORD0309,2025-09-03,Customer 068,Mumbai,West,Phone,Electronics,3,22000,0.15,56100.0,48000,8100.0
+ORD0310,2025-03-06,Customer 041,Jaipur,North,Pen Set,Stationery,5,150,0,750,325,425
+ORD0311,2025-03-07,Customer 113,Mumbai,West,Backpack,Accessories,4,1800,0.1,6480.0,3800,2680.0
+ORD0312,2025-03-05,Customer 067,Delhi,North,Headphones,Electronics,4,2500,0,10000,5200,4800
+ORD0313,2025-06-15,Customer 120,Delhi,North,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0314,2025-02-10,Customer 033,Bengaluru,South,Notebook,Stationery,5,80,0.1,360.0,175,185.0
+ORD0315,2025-11-11,Customer 069,Bengaluru,South,Desk,Furniture,2,9500,0.1,17100.0,13600,3500.0
+ORD0316,2025-03-29,Customer 085,Mumbai,West,Headphones,Electronics,5,2500,0.05,11875.0,6500,5375.0
+ORD0317,2025-01-24,Customer 083,Hyderabad,South,Laptop,Electronics,1,55000,0,55000,41000,14000
+ORD0318,2025-11-13,Customer 082,Kolkata,East,Office Chair,Furniture,5,7000,0.15,29750.0,24000,5750.0
+ORD0319,2025-11-25,Customer 039,Pune,West,Backpack,Accessories,5,1800,0.1,8100.0,4750,3350.0
+ORD0320,2025-08-21,Customer 010,Ahmedabad,West,Office Chair,Furniture,4,7000,0.1,25200.0,19200,6000.0
+ORD0321,2025-09-05,Customer 060,Pune,West,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0322,2025-06-10,Customer 111,Bengaluru,South,Notebook,Stationery,5,80,0.05,380.0,175,205.0
+ORD0323,2025-07-09,Customer 066,Hyderabad,South,Notebook,Stationery,4,80,0.05,304.0,140,164.0
+ORD0324,2025-03-04,Customer 035,Mumbai,West,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0325,2025-01-26,Customer 038,Ahmedabad,West,Office Chair,Furniture,2,7000,0,14000,9600,4400
+ORD0326,2025-06-17,Customer 120,Jaipur,North,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0327,2025-09-21,Customer 060,Hyderabad,South,Office Chair,Furniture,2,7000,0.15,11900.0,9600,2300.0
+ORD0328,2025-02-16,Customer 051,Ahmedabad,West,Desk,Furniture,4,9500,0,38000,27200,10800
+ORD0329,2025-01-25,Customer 007,Ahmedabad,West,Office Chair,Furniture,2,7000,0.1,12600.0,9600,3000.0
+ORD0330,2025-05-27,Customer 069,Kolkata,East,Backpack,Accessories,5,1800,0.15,7650.0,4750,2900.0
+ORD0331,2025-05-16,Customer 094,Pune,West,Phone,Electronics,4,22000,0.05,83600.0,64000,19600.0
+ORD0332,2025-07-25,Customer 007,Hyderabad,South,Pen Set,Stationery,3,150,0,450,195,255
+ORD0333,2025-02-07,Customer 050,Bengaluru,South,Notebook,Stationery,5,80,0.1,360.0,175,185.0
+ORD0334,2025-03-07,Customer 013,Ahmedabad,West,Desk,Furniture,5,9500,0,47500,34000,13500
+ORD0335,2025-03-15,Customer 026,Jaipur,North,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0336,2025-03-12,Customer 092,Jaipur,North,Laptop,Electronics,1,55000,0,55000,41000,14000
+ORD0337,2025-03-18,Customer 078,Hyderabad,South,Backpack,Accessories,5,1800,0.15,7650.0,4750,2900.0
+ORD0338,2025-03-25,Customer 051,Delhi,North,Notebook,Stationery,5,80,0.1,360.0,175,185.0
+ORD0339,2025-12-29,Customer 073,Kolkata,East,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0340,2025-06-19,Customer 087,Kolkata,East,Backpack,Accessories,1,1800,0.1,1620.0,950,670.0
+ORD0341,2025-12-19,Customer 081,Mumbai,West,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0342,2025-01-27,Customer 075,Pune,West,Backpack,Accessories,3,1800,0.05,5130.0,2850,2280.0
+ORD0343,2025-03-17,Customer 106,Ahmedabad,West,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0344,2025-04-08,Customer 003,Bengaluru,South,Laptop,Electronics,5,55000,0,275000,205000,70000
+ORD0345,2025-07-31,Customer 089,Ahmedabad,West,Notebook,Stationery,4,80,0.05,304.0,140,164.0
+ORD0346,2025-02-01,Customer 091,Bengaluru,South,Pen Set,Stationery,5,150,0.15,637.5,325,312.5
+ORD0347,2025-12-06,Customer 062,Delhi,North,Office Chair,Furniture,5,7000,0.1,31500.0,24000,7500.0
+ORD0348,2025-09-30,Customer 044,Jaipur,North,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0349,2025-04-09,Customer 032,Hyderabad,South,Desk,Furniture,5,9500,0.15,40375.0,34000,6375.0
+ORD0350,2025-05-28,Customer 091,Kolkata,East,Desk,Furniture,2,9500,0.1,17100.0,13600,3500.0
+ORD0351,2025-06-28,Customer 072,Bengaluru,South,Backpack,Accessories,3,1800,0.15,4590.0,2850,1740.0
+ORD0352,2025-07-22,Customer 105,Kolkata,East,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0353,2025-05-28,Customer 092,Hyderabad,South,Headphones,Electronics,3,2500,0,7500,3900,3600
+ORD0354,2025-09-03,Customer 028,Mumbai,West,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0355,2025-03-12,Customer 014,Bengaluru,South,Desk,Furniture,5,9500,0.1,42750.0,34000,8750.0
+ORD0356,2025-11-23,Customer 030,Bengaluru,South,Office Chair,Furniture,1,7000,0.05,6650.0,4800,1850.0
+ORD0357,2025-08-30,Customer 013,Pune,West,Phone,Electronics,4,22000,0.1,79200.0,64000,15200.0
+ORD0358,2025-07-28,Customer 084,Delhi,North,Laptop,Electronics,5,55000,0.05,261250.0,205000,56250.0
+ORD0359,2025-06-14,Customer 037,Ahmedabad,West,Backpack,Accessories,2,1800,0.1,3240.0,1900,1340.0
+ORD0360,2025-10-01,Customer 095,Pune,West,Phone,Electronics,5,22000,0.05,104500.0,80000,24500.0
+ORD0361,2025-01-19,Customer 108,Pune,West,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0362,2025-01-20,Customer 002,Jaipur,North,Backpack,Accessories,2,1800,0.1,3240.0,1900,1340.0
+ORD0363,2025-08-21,Customer 083,Kolkata,East,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0364,2025-05-20,Customer 025,Ahmedabad,West,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0365,2025-11-28,Customer 033,Mumbai,West,Notebook,Stationery,2,80,0.15,136.0,70,66.0
+ORD0366,2025-10-18,Customer 087,Delhi,North,Laptop,Electronics,3,55000,0.1,148500.0,123000,25500.0
+ORD0367,2025-08-07,Customer 066,Bengaluru,South,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0368,2025-04-05,Customer 018,Hyderabad,South,Phone,Electronics,4,22000,0,88000,64000,24000
+ORD0369,2025-05-14,Customer 050,Ahmedabad,West,Notebook,Stationery,2,80,0,160,70,90
+ORD0370,2025-06-04,Customer 075,Bengaluru,South,Backpack,Accessories,3,1800,0.1,4860.0,2850,2010.0
+ORD0371,2025-02-01,Customer 086,Pune,West,Desk,Furniture,3,9500,0.05,27075.0,20400,6675.0
+ORD0372,2025-07-27,Customer 088,Mumbai,West,Backpack,Accessories,3,1800,0.05,5130.0,2850,2280.0
+ORD0373,2025-11-11,Customer 029,Kolkata,East,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0374,2025-08-21,Customer 096,Bengaluru,South,Headphones,Electronics,4,2500,0.05,9500.0,5200,4300.0
+ORD0375,2025-10-03,Customer 103,Hyderabad,South,Pen Set,Stationery,5,150,0.15,637.5,325,312.5
+ORD0376,2025-09-27,Customer 058,Bengaluru,South,Office Chair,Furniture,5,7000,0,35000,24000,11000
+ORD0377,2025-02-01,Customer 107,Hyderabad,South,Phone,Electronics,5,22000,0,110000,80000,30000
+ORD0378,2025-09-24,Customer 057,Bengaluru,South,Headphones,Electronics,2,2500,0.1,4500.0,2600,1900.0
+ORD0379,2025-02-16,Customer 116,Mumbai,West,Office Chair,Furniture,5,7000,0.15,29750.0,24000,5750.0
+ORD0380,2025-09-20,Customer 054,Ahmedabad,West,Laptop,Electronics,4,55000,0.05,209000.0,164000,45000.0
+ORD0381,2025-12-11,Customer 104,Ahmedabad,West,Laptop,Electronics,5,55000,0.15,233750.0,205000,28750.0
+ORD0382,2025-01-02,Customer 096,Kolkata,East,Laptop,Electronics,4,55000,0.1,198000.0,164000,34000.0
+ORD0383,2025-06-26,Customer 090,Bengaluru,South,Phone,Electronics,1,22000,0.15,18700.0,16000,2700.0
+ORD0384,2025-01-17,Customer 037,Mumbai,West,Laptop,Electronics,1,55000,0.15,46750.0,41000,5750.0
+ORD0385,2025-07-11,Customer 115,Jaipur,North,Headphones,Electronics,2,2500,0.15,4250.0,2600,1650.0
+ORD0386,2025-02-11,Customer 088,Jaipur,North,Backpack,Accessories,4,1800,0.15,6120.0,3800,2320.0
+ORD0387,2025-10-03,Customer 051,Delhi,North,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0388,2025-06-02,Customer 060,Delhi,North,Office Chair,Furniture,1,7000,0,7000,4800,2200
+ORD0389,2025-08-24,Customer 045,Jaipur,North,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0390,2025-01-17,Customer 104,Delhi,North,Desk,Furniture,2,9500,0,19000,13600,5400
+ORD0391,2025-02-04,Customer 013,Jaipur,North,Laptop,Electronics,2,55000,0.05,104500.0,82000,22500.0
+ORD0392,2025-05-06,Customer 095,Pune,West,Backpack,Accessories,5,1800,0,9000,4750,4250
+ORD0393,2025-10-04,Customer 028,Pune,West,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0394,2025-04-30,Customer 105,Pune,West,Headphones,Electronics,5,2500,0.1,11250.0,6500,4750.0
+ORD0395,2025-03-15,Customer 085,Hyderabad,South,Notebook,Stationery,2,80,0.1,144.0,70,74.0
+ORD0396,2025-02-01,Customer 072,Bengaluru,South,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0397,2025-01-25,Customer 045,Delhi,North,Pen Set,Stationery,5,150,0.15,637.5,325,312.5
+ORD0398,2025-03-18,Customer 039,Jaipur,North,Notebook,Stationery,4,80,0.15,272.0,140,132.0
+ORD0399,2025-05-04,Customer 109,Jaipur,North,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0400,2025-01-30,Customer 072,Bengaluru,South,Desk,Furniture,2,9500,0.15,16150.0,13600,2550.0
+ORD0401,2025-07-18,Customer 032,Jaipur,North,Pen Set,Stationery,5,150,0.05,712.5,325,387.5
+ORD0402,2025-08-19,Customer 109,Kolkata,East,Office Chair,Furniture,3,7000,0,21000,14400,6600
+ORD0403,2025-01-27,Customer 035,Hyderabad,South,Phone,Electronics,5,22000,0.05,104500.0,80000,24500.0
+ORD0404,2025-10-28,Customer 093,Jaipur,North,Laptop,Electronics,1,55000,0.05,52250.0,41000,11250.0
+ORD0405,2025-06-05,Customer 117,Bengaluru,South,Backpack,Accessories,2,1800,0.1,3240.0,1900,1340.0
+ORD0406,2025-09-03,Customer 118,Pune,West,Office Chair,Furniture,2,7000,0,14000,9600,4400
+ORD0407,2025-10-10,Customer 042,Bengaluru,South,Office Chair,Furniture,4,7000,0.05,26600.0,19200,7400.0
+ORD0408,2025-06-07,Customer 034,Kolkata,East,Pen Set,Stationery,4,150,0.1,540.0,260,280.0
+ORD0409,2025-08-29,Customer 098,Hyderabad,South,Backpack,Accessories,4,1800,0,7200,3800,3400
+ORD0410,2025-07-31,Customer 006,Hyderabad,South,Office Chair,Furniture,3,7000,0.1,18900.0,14400,4500.0
+ORD0411,2025-10-11,Customer 120,Bengaluru,South,Headphones,Electronics,1,2500,0.1,2250.0,1300,950.0
+ORD0412,2025-06-18,Customer 030,Jaipur,North,Desk,Furniture,2,9500,0.05,18050.0,13600,4450.0
+ORD0413,2025-05-12,Customer 098,Jaipur,North,Office Chair,Furniture,4,7000,0.1,25200.0,19200,6000.0
+ORD0414,2025-06-30,Customer 022,Ahmedabad,West,Backpack,Accessories,4,1800,0.05,6840.0,3800,3040.0
+ORD0415,2025-09-26,Customer 005,Delhi,North,Backpack,Accessories,2,1800,0,3600,1900,1700
+ORD0416,2025-03-12,Customer 108,Mumbai,West,Laptop,Electronics,1,55000,0.15,46750.0,41000,5750.0
+ORD0417,2025-04-22,Customer 065,Bengaluru,South,Phone,Electronics,2,22000,0,44000,32000,12000
+ORD0418,2025-12-04,Customer 063,Ahmedabad,West,Notebook,Stationery,1,80,0.15,68.0,35,33.0
+ORD0419,2025-01-07,Customer 003,Pune,West,Laptop,Electronics,5,55000,0.15,233750.0,205000,28750.0
+ORD0420,2025-04-02,Customer 014,Kolkata,East,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0421,2025-11-14,Customer 068,Mumbai,West,Headphones,Electronics,2,2500,0.05,4750.0,2600,2150.0
+ORD0422,2025-02-10,Customer 048,Kolkata,East,Notebook,Stationery,3,80,0.15,204.0,105,99.0
+ORD0423,2025-12-23,Customer 029,Jaipur,North,Backpack,Accessories,5,1800,0.05,8550.0,4750,3800.0
+ORD0424,2025-07-27,Customer 049,Kolkata,East,Phone,Electronics,1,22000,0,22000,16000,6000
+ORD0425,2025-12-26,Customer 022,Jaipur,North,Backpack,Accessories,1,1800,0,1800,950,850
+ORD0426,2025-10-17,Customer 110,Mumbai,West,Backpack,Accessories,4,1800,0.1,6480.0,3800,2680.0
+ORD0427,2025-12-21,Customer 114,Mumbai,West,Laptop,Electronics,2,55000,0.05,104500.0,82000,22500.0
+ORD0428,2025-12-17,Customer 119,Ahmedabad,West,Desk,Furniture,1,9500,0,9500,6800,2700
+ORD0429,2025-01-09,Customer 027,Kolkata,East,Laptop,Electronics,2,55000,0.1,99000.0,82000,17000.0
+ORD0430,2025-03-25,Customer 073,Delhi,North,Pen Set,Stationery,1,150,0.1,135.0,65,70.0
+ORD0431,2025-07-16,Customer 097,Bengaluru,South,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0432,2025-01-28,Customer 013,Delhi,North,Phone,Electronics,5,22000,0.1,99000.0,80000,19000.0
+ORD0433,2025-11-06,Customer 099,Jaipur,North,Office Chair,Furniture,1,7000,0.1,6300.0,4800,1500.0
+ORD0434,2025-08-19,Customer 063,Jaipur,North,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0435,2025-08-10,Customer 024,Bengaluru,South,Notebook,Stationery,5,80,0.15,340.0,175,165.0
+ORD0436,2025-05-07,Customer 092,Jaipur,North,Phone,Electronics,5,22000,0.1,99000.0,80000,19000.0
+ORD0437,2025-07-14,Customer 092,Mumbai,West,Phone,Electronics,3,22000,0.05,62700.0,48000,14700.0
+ORD0438,2025-02-24,Customer 012,Delhi,North,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0439,2025-05-19,Customer 014,Pune,West,Desk,Furniture,4,9500,0.1,34200.0,27200,7000.0
+ORD0440,2025-08-18,Customer 072,Delhi,North,Phone,Electronics,2,22000,0.15,37400.0,32000,5400.0
+ORD0441,2025-07-01,Customer 071,Jaipur,North,Phone,Electronics,1,22000,0,22000,16000,6000
+ORD0442,2025-05-30,Customer 053,Mumbai,West,Notebook,Stationery,4,80,0,320,140,180
+ORD0443,2025-10-20,Customer 067,Jaipur,North,Phone,Electronics,5,22000,0.05,104500.0,80000,24500.0
+ORD0444,2025-05-18,Customer 039,Delhi,North,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0445,2025-03-27,Customer 056,Kolkata,East,Backpack,Accessories,2,1800,0,3600,1900,1700
+ORD0446,2025-02-09,Customer 047,Kolkata,East,Pen Set,Stationery,3,150,0.15,382.5,195,187.5
+ORD0447,2025-08-23,Customer 014,Kolkata,East,Office Chair,Furniture,4,7000,0.05,26600.0,19200,7400.0
+ORD0448,2025-06-20,Customer 108,Delhi,North,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0449,2025-08-09,Customer 105,Jaipur,North,Notebook,Stationery,4,80,0.1,288.0,140,148.0
+ORD0450,2025-09-03,Customer 041,Delhi,North,Desk,Furniture,3,9500,0.05,27075.0,20400,6675.0
+ORD0451,2025-12-22,Customer 082,Delhi,North,Pen Set,Stationery,3,150,0.1,405.0,195,210.0
+ORD0452,2025-05-24,Customer 105,Ahmedabad,West,Office Chair,Furniture,3,7000,0.15,17850.0,14400,3450.0
+ORD0453,2025-10-31,Customer 070,Jaipur,North,Notebook,Stationery,1,80,0.05,76.0,35,41.0
+ORD0454,2025-08-13,Customer 103,Delhi,North,Laptop,Electronics,4,55000,0.05,209000.0,164000,45000.0
+ORD0455,2025-03-13,Customer 082,Kolkata,East,Phone,Electronics,4,22000,0.15,74800.0,64000,10800.0
+ORD0456,2025-08-05,Customer 102,Kolkata,East,Office Chair,Furniture,3,7000,0.05,19950.0,14400,5550.0
+ORD0457,2025-10-26,Customer 052,Jaipur,North,Phone,Electronics,4,22000,0.15,74800.0,64000,10800.0
+ORD0458,2025-02-25,Customer 099,Jaipur,North,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0459,2025-10-16,Customer 083,Bengaluru,South,Notebook,Stationery,2,80,0,160,70,90
+ORD0460,2025-01-06,Customer 013,Jaipur,North,Notebook,Stationery,4,80,0,320,140,180
+ORD0461,2025-08-17,Customer 048,Kolkata,East,Office Chair,Furniture,5,7000,0.05,33250.0,24000,9250.0
+ORD0462,2025-06-26,Customer 004,Jaipur,North,Backpack,Accessories,5,1800,0.05,8550.0,4750,3800.0
+ORD0463,2025-02-13,Customer 015,Ahmedabad,West,Phone,Electronics,3,22000,0.15,56100.0,48000,8100.0
+ORD0464,2025-08-22,Customer 101,Delhi,North,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0465,2025-02-19,Customer 057,Bengaluru,South,Backpack,Accessories,3,1800,0.15,4590.0,2850,1740.0
+ORD0466,2025-01-23,Customer 104,Ahmedabad,West,Notebook,Stationery,1,80,0.1,72.0,35,37.0
+ORD0467,2025-12-13,Customer 103,Mumbai,West,Laptop,Electronics,3,55000,0,165000,123000,42000
+ORD0468,2025-10-10,Customer 021,Delhi,North,Office Chair,Furniture,5,7000,0.05,33250.0,24000,9250.0
+ORD0469,2025-07-27,Customer 081,Hyderabad,South,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0470,2025-01-15,Customer 095,Delhi,North,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0471,2025-07-19,Customer 001,Bengaluru,South,Backpack,Accessories,5,1800,0.15,7650.0,4750,2900.0
+ORD0472,2025-10-23,Customer 014,Bengaluru,South,Office Chair,Furniture,3,7000,0,21000,14400,6600
+ORD0473,2025-08-23,Customer 015,Delhi,North,Notebook,Stationery,3,80,0.05,228.0,105,123.0
+ORD0474,2025-11-02,Customer 050,Kolkata,East,Backpack,Accessories,5,1800,0.1,8100.0,4750,3350.0
+ORD0475,2025-08-23,Customer 080,Jaipur,North,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0476,2025-12-11,Customer 018,Delhi,North,Desk,Furniture,5,9500,0,47500,34000,13500
+ORD0477,2025-03-01,Customer 024,Hyderabad,South,Phone,Electronics,2,22000,0.1,39600.0,32000,7600.0
+ORD0478,2025-08-03,Customer 077,Hyderabad,South,Headphones,Electronics,5,2500,0.15,10625.0,6500,4125.0
+ORD0479,2025-09-07,Customer 082,Delhi,North,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0480,2025-03-13,Customer 024,Delhi,North,Headphones,Electronics,4,2500,0.1,9000.0,5200,3800.0
+ORD0481,2025-07-03,Customer 002,Hyderabad,South,Backpack,Accessories,5,1800,0,9000,4750,4250
+ORD0482,2025-10-15,Customer 065,Ahmedabad,West,Headphones,Electronics,2,2500,0.15,4250.0,2600,1650.0
+ORD0483,2025-12-30,Customer 108,Ahmedabad,West,Pen Set,Stationery,4,150,0.15,510.0,260,250.0
+ORD0484,2025-10-17,Customer 004,Ahmedabad,West,Backpack,Accessories,2,1800,0,3600,1900,1700
+ORD0485,2025-04-26,Customer 069,Bengaluru,South,Desk,Furniture,1,9500,0.1,8550.0,6800,1750.0
+ORD0486,2025-10-09,Customer 066,Kolkata,East,Headphones,Electronics,4,2500,0.15,8500.0,5200,3300.0
+ORD0487,2025-10-05,Customer 106,Mumbai,West,Phone,Electronics,3,22000,0.1,59400.0,48000,11400.0
+ORD0488,2025-08-06,Customer 014,Pune,West,Backpack,Accessories,5,1800,0.05,8550.0,4750,3800.0
+ORD0489,2025-05-15,Customer 045,Bengaluru,South,Desk,Furniture,1,9500,0.15,8075.0,6800,1275.0
+ORD0490,2025-04-18,Customer 104,Mumbai,West,Backpack,Accessories,1,1800,0.05,1710.0,950,760.0
+ORD0491,2025-04-16,Customer 105,Hyderabad,South,Pen Set,Stationery,2,150,0.05,285.0,130,155.0
+ORD0492,2025-09-30,Customer 036,Bengaluru,South,Laptop,Electronics,5,55000,0.1,247500.0,205000,42500.0
+ORD0493,2025-10-21,Customer 035,Delhi,North,Notebook,Stationery,3,80,0.1,216.0,105,111.0
+ORD0494,2025-05-22,Customer 111,Mumbai,West,Headphones,Electronics,4,2500,0,10000,5200,4800
+ORD0495,2025-12-31,Customer 042,Delhi,North,Headphones,Electronics,2,2500,0.05,4750.0,2600,2150.0
+ORD0496,2025-10-23,Customer 081,Bengaluru,South,Pen Set,Stationery,4,150,0.05,570.0,260,310.0
+ORD0497,2025-02-08,Customer 082,Kolkata,East,Pen Set,Stationery,4,150,0.15,510.0,260,250.0
+ORD0498,2025-12-22,Customer 120,Mumbai,West,Pen Set,Stationery,5,150,0.1,675.0,325,350.0
+ORD0499,2025-10-25,Customer 001,Hyderabad,South,Backpack,Accessories,4,1800,0.1,6480.0,3800,2680.0
+ORD0500,2025-10-01,Customer 051,Mumbai,West,Backpack,Accessories,3,1800,0,5400,2850,2550

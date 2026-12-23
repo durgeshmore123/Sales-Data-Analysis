@@ -1,0 +1,20 @@
+Total Revenue =
+SUM(sales_data[Revenue])
+
+Total Profit =
+SUM(sales_data[Profit])
+
+Total Orders =
+DISTINCTCOUNT(sales_data[Order_ID])
+
+Units Sold =
+SUM(sales_data[Quantity])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0) * 100
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Average Profit =
+DIVIDE([Total Profit], [Total Orders], 0)
